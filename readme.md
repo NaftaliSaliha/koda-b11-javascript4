@@ -1,4 +1,4 @@
-# Flowchart Loop Segitiga Sama Kaki
+# Flowchart Segitiga Sama Kaki
 
 ```mermaid
 
@@ -30,4 +30,34 @@ j -- tidak --> inik --> k
 
 k -- ya --> starp --> kt --> k
 k -- tidak --> print --> it --> i
+```
+
+# Flowchart Persegi
+
+```mermaid
+flowchart TD
+
+start@{ shape: sm-circ, label: "Start" }
+ini@{ shape: rect, label: "i = 0" }
+inj@{ shape: rect, label: "j = 0" }
+i@{ shape: diam, label: "i < 5" }
+j@{ shape: diam, label: "j < 5" }
+condition@{ shape: diam, label: "i == 0 || i == 4 || j == 0 || j == 4" }
+star@{ shape: rect, label: "star = \"\"" }
+x@{ shape: rect, label: "star = star + \"x\"" }
+space@{ shape: rect, label: "star = star + \" \"" }
+jt@{ shape: rect, label: "j++" }
+it@{ shape: rect, label: "i++" }
+print@{ shape: lean-r, label: "star" }
+stop@{ shape: fr-circ, label: "Stop" }
+
+start --> ini --> i
+i -- ya --> star --> inj --> j
+i -- tidak --> stop
+
+j -- ya --> condition
+j -- tidak --> print --> it --> i
+
+condition -- ya --> x --> jt --> j
+condition -- tidak --> space --> jt
 ```
