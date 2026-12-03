@@ -44,8 +44,8 @@ i@{ shape: diam, label: "i < 5" }
 j@{ shape: diam, label: "j < 5" }
 if@{ shape: diam, label: "i == 0 || i == 4 || j == 0 || j == 4" }
 star@{ shape: rect, label: "star = \"\"" }
-starp@{ shape: rect, label: "star = star + \"*\"" }
-space@{ shape: rect, label: "star = star + \" \"" }
+starp@{ shape: rect, label: "star = star + \"* \"" }
+space@{ shape: rect, label: "star = star + \"  \"" }
 jt@{ shape: rect, label: "j++" }
 it@{ shape: rect, label: "i++" }
 print@{ shape: lean-r, label: "star" }
