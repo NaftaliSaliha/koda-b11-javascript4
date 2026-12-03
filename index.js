@@ -18,9 +18,9 @@ for (let i = 0; i < 5; i++) {
 
     for (let j = 0; j < 5; j++) {
         if (i == 0 || i == 4 || j == 0 || j == 4) {
-            star = star + "*"
+            star = star + "* "
         } else {
-            star = star + " "
+            star = star + "  "
         }
     }
 
